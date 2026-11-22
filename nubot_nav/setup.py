@@ -1,4 +1,5 @@
 from glob import glob
+
 from setuptools import find_packages, setup
 
 package_name = 'nubot_nav'
@@ -29,6 +30,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'explore = nubot_nav.explore:main',
         ],
     },
 )

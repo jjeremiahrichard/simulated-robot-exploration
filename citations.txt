@@ -1,0 +1,7 @@
+[1] Codex, GPT-6. OpenAI. Used On: 2026-11-21.
+Used to prepare the local HW4 demo recorder and add RViz displays.
+See ai_citations/hw4-recording.md for scope and verification status.
+
+[2] Codex, GPT-6. OpenAI. Used On: 2026-11-21.
+Summary with AI Transcript: ai_citations/hw4-demonstrations.md
+Operated the manual demo, recorded both RViz runs, verified the MP4s and saved the autonomous map. Also updated the README.
