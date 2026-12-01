@@ -1,3 +1,4 @@
+# BEGIN_CITATION [1]
 """
 Explore a map by sending random navigation goals.
 
@@ -162,3 +163,4 @@ def main(args=None):
 
 if __name__ == '__main__':
     main()
+# END_CITATION

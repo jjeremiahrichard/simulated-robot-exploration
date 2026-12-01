@@ -1,4 +1,5 @@
 <launch>
+  <!-- BEGIN_CITATION [1] -->
   <arg name="world" default="nubot_simple.sdf" />
 
   <include file="$(find-pkg-share nubot)/launch/simulate.launch.xml">
@@ -25,4 +26,5 @@
         output="screen">
     <param name="use_sim_time" value="true" />
   </node>
+  <!-- END_CITATION -->
 </launch>

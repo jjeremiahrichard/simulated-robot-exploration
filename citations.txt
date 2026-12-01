@@ -1,7 +1,36 @@
-[1] Codex, GPT-6. OpenAI. Used On: 2026-11-21.
-Used to prepare the local HW4 demo recorder and add RViz displays.
-See ai_citations/hw4-recording.md for scope and verification status.
+[1] ChatGPT, OpenAI. GPT-6. Used On: 2026-11-16 - 2026-11-30
+
+Used throughout HW4 for assistance configuring the nubot_nav package,
+launch files, Nav2 parameters, SLAM Toolbox settings, and RViz displays.
+Assistance included troubleshooting node activation and communication
+issues, switching to Cyclone DDS, and updating the launch configuration
+to use bringup_launch.py with SLAM enabled.
+
+ChatGPT also helped implement the autonomous exploration node, including
+sampling free map cells, checking clearance from known obstacles, sending
+NavigateToPose goals, and selecting another goal after each result.
+Additional assistance covered installing launch/configuration files through
+setup.py and correcting import order and docstring formatting after running
+colcon test.
+
+I worked through the setup and debugging interactively, ran the suggested
+commands, and used terminal output and behavior in Gazebo and RViz to
+check the changes. I also ran colcon build and colcon test and worked
+through the reported formatting errors.
+
+ChatGPT also helped draft and revise the README instructions and project description.
 
 [2] Codex, GPT-6. OpenAI. Used On: 2026-11-21.
-Summary with AI Transcript: ai_citations/hw4-demonstrations.md
-Operated the manual demo, recorded both RViz runs, verified the MP4s and saved the autonomous map. Also updated the README.
+
+Video recording assistance:
+I had already made my own recordings and asked Codex to run and record
+additional manual and autonomous demonstrations so I could compare them
+with mine. Codex launched the existing project, selected and sent goals
+for the manual demonstration, and ran the existing exploration node for
+the autonomous demonstration.
+
+Codex captured the RViz window, converted the recordings to H.264 MP4,
+checked the resulting videos, and saved the map from the autonomous run.
+The recording runs used the existing exploration code, launch files,
+and navigation parameters. Codex also prepared recording helpers,
+updated RViz displays, and updated the README.

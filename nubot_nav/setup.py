@@ -12,9 +12,11 @@ setup(
         ('share/ament_index/resource_index/packages',
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
+        # BEGIN_CITATION [1]
         ('share/' + package_name + '/launch', glob('launch/*.xml')),
         ('share/' + package_name + '/config', glob('config/*.yaml')),
         ('share/' + package_name + '/config', glob('config/*.rviz')),
+        # END_CITATION
     ],
     package_data={'': ['py.typed']},
     install_requires=['setuptools'],
@@ -30,7 +32,9 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            # BEGIN_CITATION [1]
             'explore = nubot_nav.explore:main',
+            # END_CITATION
         ],
     },
 )

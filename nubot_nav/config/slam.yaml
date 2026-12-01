@@ -1,3 +1,4 @@
+# BEGIN_CITATION [1]
 slam_toolbox:
   ros__parameters:
 
@@ -78,3 +79,4 @@ slam_toolbox:
     use_response_expansion: true
     min_pass_through: 1
     occupancy_threshold: 0.1
+# END_CITATION
