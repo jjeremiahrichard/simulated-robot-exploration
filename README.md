@@ -32,11 +32,11 @@ With the ROS 2 Lyrical workspace sourced and `nubot` installed, choose one mode 
 
 3. Video demonstrating manual navigation and corridor mapping:
 
-   https://github.com/user-attachments/assets/110a7141-4030-44ff-9117-1a656f8ab12f
+   https://github.com/user-attachments/assets/acce81ec-d0f9-445d-8e9e-3c3bdfa350c3
 
 4. Video demonstrating autonomous exploration and mapping:
 
-   https://github.com/user-attachments/assets/d5fbfa7e-9b86-42b1-97b5-84241e436913
+   https://github.com/user-attachments/assets/dcb66a2f-1f3a-4c4a-bcc1-6228572b8430
 
 ## Configuration
 
