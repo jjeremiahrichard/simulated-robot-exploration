@@ -34,3 +34,5 @@ checked the resulting videos, and saved the map from the autonomous run.
 The recording runs used the existing exploration code, launch files,
 and navigation parameters. Codex also prepared recording helpers,
 updated RViz displays, and updated the README.
+
+[3] OpenAI Codex helped revise the portfolio README after submission. The original ROS code is unchanged.
