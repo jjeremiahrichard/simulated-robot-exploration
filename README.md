@@ -1,16 +1,20 @@
 # Simulated mobile robot exploration and mapping
 
+[**View this project on my portfolio →**](https://jjeremiahrichard.github.io/-Engineering-Portfolio/projects/navigation/) · [Exploration node](nubot_nav/nubot_nav/explore.py) · [Map metadata](maps/explored_map.yaml)
+
 A simulated Nubot mapped corridors in Gazebo by choosing destinations from its growing occupancy grid. I built the ROS 2 exploration node and configured the Nav2 and SLAM Toolbox launch workflow for Northwestern ME450 Homework 4.
 
 ## Autonomous exploration and mapping
 
-https://github.com/user-attachments/assets/dcb66a2f-1f3a-4c4a-bcc1-6228572b8430
+![RViz showing the simulated robot selecting goals and mapping the surrounding corridors](media/autonomous.gif)
+
+[Full RViz recording · MP4 · 1 min 52 sec](media/autonomous.mp4)
 
 ## Manual navigation and corridor mapping
 
-https://github.com/user-attachments/assets/acce81ec-d0f9-445d-8e9e-3c3bdfa350c3
+![RViz showing the robot navigating to manually selected goals as the corridor map grows](media/manual.gif)
 
-[See the RViz view and saved map](https://jjeremiahrichard.github.io/-Engineering-Portfolio/projects/navigation/) · [Exploration node](nubot_nav/nubot_nav/explore.py) · [Map metadata](maps/explored_map.yaml)
+[Full RViz recording · MP4 · 1 min 9 sec](media/manual.mp4)
 
 ## How the robot picks a destination
 
